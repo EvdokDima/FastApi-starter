@@ -1,0 +1,1 @@
+# Directory for request and response schemas of endpoints (pydantic)
