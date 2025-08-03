@@ -19,9 +19,11 @@
 ## Быстрый старт
 
 ### 1. Клонировать репозиторий
+```
+git clone https://github.com/EvdokDima/FastApi-starter.git
+cd FastApi-starter
+```
 
-git clone https://github.com/your-username/fastapi-starter.git
-cd fastapi-starter
 ### 2. Настроить переменные окружения в .env
 
 ```
